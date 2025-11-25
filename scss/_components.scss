@@ -1,0 +1,88 @@
+@use 'variables' as *;
+
+.hero {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+
+  &__image { width: 100%; height: auto; }
+
+  &__content {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0,0,0,.6);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    border-radius: $radius;
+  }
+
+  &__title { font-size: 2em; margin-bottom: 10px; }
+
+  &__subtitle {
+    font-size: 1.2em;
+    background: $color-sky;
+    padding: 5px 10px;
+    border: 1px solid #fff;
+    border-radius: $radius;
+  }
+}
+
+.registration {
+  background: $color-surface;
+  padding: 20px;
+  max-width: 600px;
+  margin: 2rem auto;
+  border-radius: $radius;
+  box-shadow: $shadow;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  &__input, &__select {
+    padding: 8px;
+    font-size: 16px;
+  }
+
+  &__button {
+    background: $color-accent;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: $radius;
+    cursor: pointer;
+    &:hover { background: darken($color-accent, 10%); }
+  }
+}
+
+.summary {
+  background: #f9f9f9;
+  padding: 20px;
+  max-width: 800px;
+  margin: 2rem auto;
+  border-radius: $radius;
+  box-shadow: $shadow;
+
+  &__stats {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+}
+
+.stat-card {
+  flex: 1 1 200px;
+  background: $color-surface;
+  border-radius: $radius;
+  padding: 20px;
+  text-align: center;
+  box-shadow: $shadow;
+
+  &__title { margin-bottom: 10px; font-size: 1.1em; }
+  &__value { font-size: 2em; color: $color-brand; }
+}

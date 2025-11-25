@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Guías - Hound Express</title>
+    <link rel="stylesheet" href="Styles/main.css"> 
+    <script src="js/main.js" defer></script>
+</head>
+<body style="background-color: #ff7e33; font-weight: 600;">
+
+    <header class="header">
+        <img src="img/logoAzulBlancoHE.png" class="header__logo">
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li class="header__item"><a class="header__link" href="index.html">Inicio</a></li>
+                <!--<li class="header__item"><a class="header__link" href="Registro.html">Registro de guías</a></li>
+                <li class="header__item"><a class="header__link" href="estadogeneral.html">Estado general</a></li>-->
+                <li class="header__item"><a class="header__link" href="Listadeguias.html">Lista de guías</a></li>
+                <!--<li class="header__item"><a class="header__link" href="buscarguias.html">Buscar guías</a></li>
+                <li class="header__item"><a class="header__link" href="historial.html">Historial de guías</a></li>-->
+                <li class="header__item"><a class="header__link" href="Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="padding: 20px;">
+        <h2 style="text-align:center;">Lista de Guías Registradas</h2>
+
+        <div id="contenedorGuias"></div>
+
+    </main>
+
+    <div id="modalHistorial" class="modal" style="
+        display:none; position:fixed; top:0; left:0;
+        width:100%; height:100%; background:rgba(0,0,0,0.6);
+        justify-content:center; align-items:center; font-weight: 700;">
+        
+        <div class="modal__contenido" style="
+            background:rgb(255, 255, 255); padding:20px; width:350px;
+            border-radius:10px; font-weight: 600;">
+            
+            <h3>Historial de Cambios</h3>
+            <ul id="listaHistorial"></ul>
+
+            <button onclick="cerrarModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="registro.js"></script>
+</body>
+</html>

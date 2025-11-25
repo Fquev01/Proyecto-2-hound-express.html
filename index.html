@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="Styles/main.css" />
+  <script src="js/main.js" defer></script>
+  <title>Hound Express proyecto 2</title>
+</head>
+
+<body>
+  
+  <header class="header">
+    <img src="img/logoAzulBlancoHE.png" alt="Hound Express Logo" class="header__logo" />
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li class="header__item"><a class="header__link" href="index.html">Inicio</a></li>
+        <!-- <li class="header__item"><a class="header__link" href="Registro.html">Registro de guías</a></li>-->
+        <!--<li class="header__item"><a class="header__link" href="estadogeneral.html">Estado General</a></li>-->
+        <li class="header__item"><a class="header__link" href="Listadeguias.html">Lista de guías</a></li>
+        <!--<li class="header__item"><a class="header__link" href="buscarguias.html">Buscar guías</a></li>-->
+        <!--<li class="header__item"><a class="header__link" href="historial.html">Historial de guías</a></li>-->
+        <li class="header__item"><a class="header__link" href="Contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="img/banner.jpg" alt="Banner Image" class="hero__image" />
+      <div class="hero__content">
+        <h2 class="hero__title">Bienvenido a Hound Express</h2>
+        <p class="hero__subtitle">Tu plataforma más rápida y de confianza para el registro y gestión de guías.</p>
+      </div>
+    </section>
+
+    <section class="registration">
+      <h3 class="registration__title">Formulario de Registro</h3>
+      <form id="registroetiqueta" class="form">
+        <label class="form__label" for="Guia">Número de Guía</label>
+        <input class="form__input" type="text" id="Guia" name="numeroGuia" placeholder="Ingrese el número de guía" required />
+
+        <label class="form__label" for="Origen">Origen</label>
+        <input class="form__input" type="text" id="Origen" name="origen" placeholder="Ingrese el origen" required />
+
+        <label class="form__label" for="Destino">Destino</label>
+        <input class="form__input" type="text" id="Destino" name="destino" placeholder="Ingrese el destino" required />
+
+        <label class="form__label" for="Destinatarios">Destinatarios</label>
+        <input class="form__input" type="text" id="Destinatarios" name="destinatarios" placeholder="Ingrese los destinatarios" required />
+
+        <label class="form__label" for="FechaCreacion">Fecha de Creación</label>
+        <input class="form__input" type="date" id="FechaCreacion" name="fechaCreacion" required />
+
+        <label class="form__label" for="Estado">Estado</label>
+        <select class="form__select" id="Estado" name="estado" required>
+          <option value="Pendiente">Pendiente</option>
+          <option value="en transito">En tránsito</option>
+          <option value="entregado">Entregado</option>
+        </select>
+
+        <button class="form__button" type="submit">Registrar</button>
+      </form>
+    </section>
+
+    <section class="summary">
+      <h2 class="summary__title">Panel de Estado General</h2>
+      <div class="summary__stats">
+        <article class="stat-card">
+          <h3 class="stat-card__title">Total de Guías Activas</h3>
+          <p class="stat-card__value" id="Totalguias">0</p>
+        </article>
+        <article class="stat-card">
+          <h3 class="stat-card__title">Guías en tránsito</h3>
+          <p class="stat-card__value" id="guiastransito">0</p>
+        </article>
+        <article class="stat-card">
+          <h3 class="stat-card__title">Guías Entregadas</h3>
+          <p class="stat-card__value" id="guiasentregadas">0</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__content">
+      <p>&copy; 2025 Hound Express. Todos los derechos reservados.</p>
+      <p>Desarrollado por Francois Quevedo</p>
+      <nav class="footer__links">
+        <a class="footer__link" href="mailto:frankart_385@hotmail.com">Contacto</a>
+        <a class="footer__link" href="/politica-de-privacidad">Política de privacidad</a>
+        <a class="footer__link" href="/terminos-y-condiciones">Términos y condiciones</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
